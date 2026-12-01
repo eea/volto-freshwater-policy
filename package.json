@@ -19,10 +19,10 @@
   "resolutions": {
     "react-countup/countup.js": "2.5.0",
     "d3-array": "^2.12.1",
-    "@elastic/react-search-ui": "1.20.2",
-    "@elastic/react-search-ui-views": "1.20.2",
+    "@elastic/react-search-ui": "1.21.2",
+    "@elastic/react-search-ui-views": "1.21.2",
     "@elastic/search-ui": "1.21.2",
-    "@eeacms/countup": "^2.0.6"
+    "@eeacms/countup": "^4.0.3"
   },
   "addons": [
     "@eeacms/volto-datablocks",
@@ -36,15 +36,15 @@
     "@plone-collective/volto-authomatic"
   ],
   "dependencies": {
-    "@eeacms/countup": "*",
+    "@eeacms/countup": "^4.0.3",
     "@eeacms/volto-block-style": "*",
-    "@eeacms/volto-datablocks": "^8.0.1",
-    "@eeacms/volto-eea-design-system": "^1.31.2",
-    "@eeacms/volto-eea-website-theme": "^4.0.1",
-    "@eeacms/volto-globalsearch": "^4.0.1",
-    "@eeacms/volto-listing-block": "^10.0.1",
+    "@eeacms/volto-datablocks": "^10.0.0",
+    "@eeacms/volto-eea-design-system": "^1.70.0",
+    "@eeacms/volto-eea-website-theme": "^5.0.7",
+    "@eeacms/volto-globalsearch": "^5.0.0",
+    "@eeacms/volto-listing-block": "^12.0.0",
     "@eeacms/volto-openlayers-map": "2.0.1",
-    "@eeacms/volto-searchlib": "^4.0.1",
+    "@eeacms/volto-searchlib": "^8.0.0",
     "@eeacms/volto-tabs-block": "11.0.0",
     "@plone-collective/volto-authomatic": "2.0.1",
     "d3-array": "^2.12.1",
